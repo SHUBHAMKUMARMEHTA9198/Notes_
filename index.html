@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Multi-User Notes App</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Login / Register Page -->
+  <div id="authContainer" class="login-container">
+    <h1>Notes App</h1>
+
+    <div id="loginForm">
+      <input type="text" id="loginUsername" placeholder="Enter username">
+      <input type="password" id="loginPassword" placeholder="Enter password">
+      <button id="loginBtn">Login</button>
+      <p>Don't have an account? <span id="showRegister">Register</span></p>
+    </div>
+
+    <div id="registerForm" class="hidden">
+      <input type="text" id="registerUsername" placeholder="Choose username">
+      <input type="password" id="registerPassword" placeholder="Choose password">
+      <button id="registerBtn">Register</button>
+      <p>Already have an account? <span id="showLogin">Login</span></p>
+    </div>
+  </div>
+
+  <!-- Notes App Page -->
+  <div id="appContainer" class="app-container hidden">
+    <header>
+      <h1 id="welcomeUser">My Notes</h1>
+      <div class="controls">
+        <input type="text" id="searchBox" placeholder="Search notes...">
+        <button id="toggleThemeBtn">🌙 Dark Mode</button>
+        <button id="logoutBtn">🚪 Logout</button>
+      </div>
+    </header>
+
+    <main>
+      <div class="note-input">
+        <textarea id="noteText" placeholder="Write your note here..."></textarea>
+        <button id="addNoteBtn">Add Note</button>
+      </div>
+
+      <div id="notesContainer" class="notes-grid"></div>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
